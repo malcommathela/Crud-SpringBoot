@@ -1,0 +1,6 @@
+com\example\demo\product\ProductRepository.class
+com\example\demo\product\StudentConfig.class
+com\example\demo\product\ProductController.class
+com\example\demo\CrudApplication.class
+com\example\demo\product\ProductService.class
+com\example\demo\product\Product.class
